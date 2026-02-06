@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puma</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #111;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 24px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f00;
+    }
+    .hero {
+      background: url('https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/192257/01/fnd/IND/fmt/png/Puma-Hero-Banner') no-repeat center center/cover;
+      height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 48px;
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+    }
+    section {
+      padding: 60px 40px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product-card {
+      border: 1px solid #ddd;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+    .product-card img {
+      width: 200px;
+      height: 200px;
+      object-fit: contain;
+      margin: 0 auto;
+      display: block;
+    }
+    .product-card h3 {
+      margin: 15px 0 10px;
+    }
+    .product-card p {
+      color: #555;
+    }
+    .product-card button {
+      background: #000;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: background 0.3s;
+    }
+    .product-card button:hover {
+      background: #f00;
+    }
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Puma</h1>
+    <nav>
+      <a href="https://in.puma.com/in/en/mens">Men</a>
+      <a href="https://in.puma.com/in/en/womens">Women</a>
+      <a href="https://in.puma.com/in/en/kids">Kids</a>
+      <a href="https://in.puma.com/in/en/puma-sale-collection">Sale</a>
+      <a href="https://in.puma.com/in/en/sports">New Arrivals</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Forever Faster</h2>
+  </section>
+
+  <section id="men">
+    <h2>Men's Collection</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/192257/01/fnd/IND/fmt/png/Puma-Men-Shoe" alt="Puma Shoe">
+        <h3>Puma Running Shoe</h3>
+        <p>₹4,999</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/586668/01/fnd/IND/fmt/png/Puma-Men-Tshirt" alt="Puma T-shirt">
+        <h3>Puma Sports T-shirt</h3>
+        <p>₹1,499</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- New Collection for Men -->
+    <h3 style="margin-top:40px;">New Collection</h3>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/521269/01/fnd/IND/fmt/png/Puma-Men-Jacket" alt="Puma Jacket">
+        <h3>Puma Training Jacket</h3>
+        <p>₹3,999</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/078004/01/fnd/IND/fmt/png/Puma-Men-Cap" alt="Puma Cap">
+        <h3>Puma Sports Cap</h3>
+        <p>₹799</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="women">
+    <h2>Women's Collection</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/192258/01/fnd/IND/fmt/png/Puma-Women-Shoe" alt="Puma Shoe">
+        <h3>Puma Training Shoe</h3>
+        <p>₹5,499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/586669/01/fnd/IND/fmt/png/Puma-Women-Tshirt" alt="Puma T-shirt">
+        <h3>Puma Tank Top</h3>
+        <p>₹1,299</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/078002/01/fnd/IND/fmt/png/Puma-Women-Backpack" alt="Puma Backpack">
+        <h3>Puma Women’s Backpack</h3>
+        <p>₹2,499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/521268/01/fnd/IND/fmt/png/Puma-Women-Legging" alt="Puma Leggings">
+        <h3>Puma Training Leggings</h3>
+        <p>₹1,999</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- New Collection for Women -->
+    <h3 style="margin-top:40px;">New Collection</h3>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/521270/01/fnd/IND/fmt/png/Puma-Women-Jacket" alt="Puma Jacket">
+        <h3>Puma Sports Jacket</h3>
+        <p>₹4,499</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/078005/01/fnd/IND/fmt/png/Puma-Women-Cap" alt="Puma Cap">
+        <h3>Puma Training Cap</h3>
+        <p>₹699</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="kids">
+    <h2>Kids' Collection</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/192259/01/fnd/IND/fmt/png/Puma-Kids-Shoe" alt="Puma Kids Shoe">
+        <h3>Puma Kids Sneaker</h3>
+        <p>₹2,999</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://images.puma.com/image/upload/f_auto,q_auto/global/586667/01/fnd/IND/fmt/png/Puma-Kids-Tshirt" alt="Puma Kids T-shirt">
+        <h3>Puma Kids Graphic Tee</h3>
+        <p>₹999</p>
+        <button>Add to Cart</button>
+      </
